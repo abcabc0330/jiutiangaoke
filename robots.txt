@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jiutiangaoke.pages.dev/sitemap.xml
+Sitemap: https://jiutiangaoke.com/sitemap.xml

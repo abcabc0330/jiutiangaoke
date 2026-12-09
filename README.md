@@ -25,4 +25,4 @@ python3 -m http.server 8000
 ## 上线前待办
 
 - 把 `hello@jiutiangaoke.com` 换成真实邮箱
-- 绑定自定义域名后，同步替换 `index.html` / `about.html` / `privacy.html` 里的 canonical、og:url、og:image，以及 `sitemap.xml`、`robots.txt` 中的地址
+- 域名已绑 `jiutiangaoke.com`（apex + www），canonical / og:image / sitemap / robots 已同步为正式域名
